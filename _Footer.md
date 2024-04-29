@@ -1,0 +1,1 @@
+Доступ к боту по сслыке - https://t.me/sinemasearchbot
